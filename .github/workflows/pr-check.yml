@@ -49,7 +49,7 @@
             {
               runtime: bun,
               runtime_version: 1.4.4,
-              install_command: 'true',
+              install_command: bun install --frozen-lockfile --ignore-scripts,
               qlty_scan_scope: diff,
               sarif_upload: false
             }
